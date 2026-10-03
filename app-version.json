@@ -1,8 +1,8 @@
 {
-  "version": "2.0.58",
-  "versionCode": 59,
-  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.58/Aham.Fit-2.0.58.apk",
-  "sha256": "76c1d9a24e0300170b4cdc9b46bc2ff740bc86e878ff463c7d777378ed5809ee",
-  "size": 57939268,
-  "notes": "Easier log UX: sticky Undo, better portion sheet, clear + vs adjust."
+  "version": "2.0.59",
+  "versionCode": 60,
+  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.59/Aham.Fit-2.0.59.apk",
+  "sha256": "39d3f5bcc254a4cfffd53a8f713d651ec123f7bca37f72fe06b44a2dcad9600b",
+  "size": 57943732,
+  "notes": "Serving size picker + quantity field like MFP. Search shows your foods instantly."
 }
