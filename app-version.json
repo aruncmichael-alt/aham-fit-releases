@@ -1,8 +1,8 @@
 {
-  "version": "2.0.60",
-  "versionCode": 61,
-  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.60/Aham.Fit-2.0.60.apk",
-  "sha256": "03144f539a6528becc2b2054dab57a3c893af062aeb5bf8fdfc81781412485b9",
-  "size": 57950076,
-  "notes": "Fix garbled-STT Indian-staples voice matching and the stuck in-app update prompt."
+  "version": "2.0.61",
+  "versionCode": 62,
+  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.61/Aham.Fit-2.0.61.apk",
+  "sha256": "9dec332fb0f92dbcd377a8c158541093b1c4cd7ca907e10c8ea4edfaa471beb6",
+  "size": 57954640,
+  "notes": "Voice and photo logging no longer hang: upload timeout with safe retry, duplicate-tap protection, clearer notices when foods are not found or AI is slow. Fixes dropped foods when logging by text or photo hint."
 }
