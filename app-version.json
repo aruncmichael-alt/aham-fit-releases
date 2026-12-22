@@ -1,8 +1,8 @@
 {
-  "version": "2.0.61",
-  "versionCode": 62,
-  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.61/Aham.Fit-2.0.61.apk",
-  "sha256": "9dec332fb0f92dbcd377a8c158541093b1c4cd7ca907e10c8ea4edfaa471beb6",
-  "size": 57954640,
-  "notes": "Voice and photo logging no longer hang: upload timeout with safe retry, duplicate-tap protection, clearer notices when foods are not found or AI is slow. Fixes dropped foods when logging by text or photo hint."
+  "version": "2.0.62",
+  "versionCode": 63,
+  "apkUrl": "https://github.com/aruncmichael-alt/aham-fit-releases/releases/download/v2.0.62/Aham.Fit-2.0.62.apk",
+  "sha256": "8dca2c89fa59d202fd687ea06fbbce7330c244df03563c446a414103a7f0c08b",
+  "size": 58010356,
+  "notes": "Voice logging now transcribes on your phone and only sends the text, so it works reliably and faster. Coach mic uses on-device speech too. Clearer message when the server can\u0027t be reached."
 }
